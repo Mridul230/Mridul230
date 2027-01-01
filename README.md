@@ -1,37 +1,44 @@
-# Mridul Sharma
+![Mridul Sharma — Full-stack developer working with React, Node.js and PostgreSQL](./profile-banner.svg)
 
-**Full-stack developer · B.Tech in Computer Science, Jaypee University of Information Technology · Class of 2028**
+<p align="center">
+  <a href="https://linkedin.com/in/mridul-sharma-b3a7ba31a/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/Mridul_2005/"><strong>LeetCode</strong></a> &nbsp; · &nbsp;
+  <a href="https://messhall-booking.onrender.com"><strong>Try MessHall ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://medtask-care.onrender.com"><strong>Explore MedTask ↗</strong></a>
+</p>
 
-I build web applications with React, Node.js and PostgreSQL. I’m especially interested in how software handles concurrent requests, keeps data consistent and shows users what changed in real time.
+I’m a computer science student at **Jaypee University of Information Technology** (2028), open to **remote software engineering internships in India**. I like working on problems where timing matters, from two groups trying to book the last table to hospital staff coordinating appointments.
 
-[LinkedIn](https://linkedin.com/in/mridul-sharma-b3a7ba31a/) · [LeetCode](https://leetcode.com/u/Mridul_2005/) · Open to remote software engineering internships in India
+## Featured projects
 
-## Selected projects
+### 🍽️ MessHall &nbsp; · &nbsp; Group dining reservations
 
-### MessHall · Group dining reservations
+[Live demo ↗](https://messhall-booking.onrender.com) &nbsp; / &nbsp; [Frontend](https://github.com/Mridul230/messhall-frontend) &nbsp; / &nbsp; [Backend](https://github.com/Mridul230/messhall)
 
-[Live demo](https://messhall-booking.onrender.com) · [Frontend](https://github.com/Mridul230/messhall-frontend/tree/codex/frontend-experience) · [Backend](https://github.com/Mridul230/messhall/tree/codex/restrict-cors)
+**What happens when 40 requests compete for 20 seats?** I used PostgreSQL advisory locks and atomic updates to keep reservations within capacity, even when students book in groups of up to four. Socket.IO updates availability across browsers.
 
-Students can reserve seats in groups of up to four. PostgreSQL advisory locks and atomic updates prevent competing requests from booking the same seats. Socket.IO keeps availability current across browsers.
+| Local load test | Requests | Overbookings | 95th percentile response time |
+| :--- | ---: | ---: | ---: |
+| 10 runs × 40 simultaneous requests | 400 | **0** | **399 ms** |
 
-In 10 local tests, each with 40 simultaneous requests for 20 seats, the API recorded **zero overbookings**. The 95th-percentile response time was **399 ms** across 400 requests.
+To try it, register a mess or join one with an organization code.
 
-The demo opens at sign-in. New users can register a mess or join one with an organization code.
+### 🩺 MedTask &nbsp; · &nbsp; Hospital care coordination
 
-### MedTask · Hospital appointment and task coordination
+[Live demo ↗](https://medtask-care.onrender.com) &nbsp; / &nbsp; [Frontend](https://github.com/Mridul230/medtask-frontend) &nbsp; / &nbsp; [Backend](https://github.com/Mridul230/medtask)
 
-[Live demo](https://medtask-care.onrender.com) · [Frontend](https://github.com/Mridul230/medtask-frontend) · [Backend](https://github.com/Mridul230/medtask)
+Hospital staff can manage appointments, assign doctors and track care tasks in one place. I connected a React dashboard to an Express API backed by PostgreSQL, with JWT authentication and role-based permissions.
 
-MedTask helps hospital staff manage appointments, assign doctors and track care tasks. The React interface connects to an Express API backed by PostgreSQL, with JWT authentication and role-based access.
+The demo requires a staff account. The frontend and backend repositories are open to explore.
 
-The demo requires a staff account.
+## My toolkit
 
-## Tools I use
+| Area | Tools |
+| :--- | :--- |
+| Languages | JavaScript · Python · C++ · SQL |
+| Web | React · Node.js · Express · REST APIs · Socket.IO |
+| Data & deployment | PostgreSQL · Prisma · Docker · GitHub Actions · Render |
 
-- **Languages** — JavaScript, Python, C++, SQL
-- **Web** — React, Node.js, Express, Socket.IO, REST APIs
-- **Data and deployment** — PostgreSQL, Prisma, Docker, GitHub Actions, Render
+## Competitive programming
 
-## Beyond development
-
-I led the SIAM JUIT competitive programming team in 2025–26 and mentored students in data structures and algorithms.
+I led the **SIAM JUIT competitive programming team** in 2025–26 and mentored students in data structures and algorithms. [See my LeetCode profile ↗](https://leetcode.com/u/Mridul_2005/)

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1200 336">
+<title>Mridul Sharma — Full-stack developer</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#081324"/><stop offset="1" stop-color="#102641"/></linearGradient>
+<pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#82acdd" opacity=".32"/></pattern>
+</defs>
+<rect width="1200" height="336" rx="24" fill="url(#bg)"/>
+<rect x="650" y="13" width="535" height="310" fill="url(#dots)"/>
+<g fill="none" stroke="#568bb4" stroke-width="2" opacity=".8"><path d="M650 240h55l88-43M700 70h36l56 26M1010 108l75-36h62M1000 209l85 42h62"/></g>
+<g fill="#52eec0"><circle cx="650" cy="240" r="5"/><circle cx="700" cy="70" r="5"/><circle cx="1147" cy="72" r="5"/><circle cx="1147" cy="251" r="5"/></g>
+<g transform="translate(901 215)" stroke="#7368fd" stroke-width="2">
+<path d="M-151 0 0 69 151 0v13L0 82l-151-69Z" fill="#7368fd" fill-opacity=".32"/>
+<path d="M-151 0 0-69 151 0 0 69Z" fill="#111f38"/>
+<path d="M-151 0 0-69 151 0 0 69Z" fill="#7368fd" fill-opacity=".16"/>
+<path d="M-126 3l13 6m7 3 6 3" stroke-width="4"/></g>
+<g transform="translate(901 163)" stroke="#36bdf5" stroke-width="2">
+<path d="M-151 0 0 69 151 0v13L0 82l-151-69Z" fill="#36bdf5" fill-opacity=".32"/>
+<path d="M-151 0 0-69 151 0 0 69Z" fill="#111f38"/>
+<path d="M-151 0 0-69 151 0 0 69Z" fill="#36bdf5" fill-opacity=".16"/>
+<path d="M-126 3l13 6m7 3 6 3" stroke-width="4"/></g>
+<g transform="translate(901 111)" stroke="#50f1c2" stroke-width="2">
+<path d="M-151 0 0 69 151 0v13L0 82l-151-69Z" fill="#50f1c2" fill-opacity=".32"/>
+<path d="M-151 0 0-69 151 0 0 69Z" fill="#111f38"/>
+<path d="M-151 0 0-69 151 0 0 69Z" fill="#50f1c2" fill-opacity=".16"/>
+<path d="M-126 3l13 6m7 3 6 3" stroke-width="4"/></g>
+<path d="M870 97l-32 14 32 14m62-28 32 14-32 14m-15-39-32 50" stroke="#8affdf" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="60" y="83" fill="#61f5cb" font-size="22" font-weight="bold" letter-spacing="4">FULL-STACK DEVELOPER</text>
+<text x="56" y="184" fill="#f5f9ff" font-size="80" font-weight="bold" letter-spacing="-3">Mridul Sharma</text>
+<text x="60" y="252" fill="#bbd2ed" font-family="monospace" font-size="26">React  ·  Node.js  ·  PostgreSQL</text>
+</g></svg>
